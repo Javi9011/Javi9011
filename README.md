@@ -90,15 +90,6 @@ A full-stack enterprise application designed to manage printer fleets, customers
 - Experience developing enterprise applications and financial services solutions.
 - Strong background in API development, database management, and distributed systems.
 
----
-
-## 📊 GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Javi9011&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Javi9011&layout=compact&theme=github_dark&hide_border=true)
-
----
 
 ## 🤝 Let's Connect
 
