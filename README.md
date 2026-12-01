@@ -125,7 +125,6 @@ My professional portfolio showcasing my experience, technical skills, and softwa
 - Experience developing enterprise applications and financial services solutions.
 - Strong background in API development, database management, and distributed systems.
 
-
 ## 📫 Let's Connect
 
 <p align="center">
