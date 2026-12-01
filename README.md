@@ -82,6 +82,41 @@ A full-stack enterprise application designed to manage printer fleets, customers
 - Agile Development
 
 ---
+## ⭐ Featured Projects
+
+### 1. PrintControl — Enterprise Printer Management Platform
+A full-stack microservices application for managing printer fleets, customers, contracts, maintenance, and automated alerts.
+
+**Tech Stack:** Python · Django REST Framework · React · TypeScript · PostgreSQL · Docker
+
+[Frontend](https://github.com/Javi9011/printcontrol-ms-frontend) · [Equipment API](https://github.com/Javi9011/printcontrol-ms-equipos) · [Customers API](https://github.com/Javi9011/printcontrol-ms-clientes)
+
+### 2. Personal Developer Portfolio
+My professional portfolio showcasing my experience, technical skills, and software engineering projects.
+
+**Tech Stack:** React · TypeScript · Vite · CSS
+
+[Visit Portfolio](https://nelson-amaya-portfolio.onrender.com)
+
+---
+
+## 🎯 Currently Focused On
+
+- Building scalable backend systems with Python and Django.
+- Designing REST APIs and microservices architectures.
+- Developing cloud-based applications with AWS.
+- Improving software architecture, automation, and deployment workflows.
+- Building modern user interfaces with React and TypeScript.
+
+---
+
+## 💡 Engineering Principles
+
+- Clean and maintainable code
+- Scalable software architecture
+- Security and reliability
+- Performance optimization
+- Continuous learning and improvement
 
 ## 💼 Professional Experience
 
