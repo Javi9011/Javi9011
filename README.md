@@ -126,12 +126,14 @@ My professional portfolio showcasing my experience, technical skills, and softwa
 - Strong background in API development, database management, and distributed systems.
 
 
+
 <h2 align="center">📫 Let's Connect</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nelsonamayag/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="https://nelson-amaya-portfolio.onrender.com/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
