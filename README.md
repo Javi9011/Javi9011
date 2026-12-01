@@ -125,15 +125,19 @@ My professional portfolio showcasing my experience, technical skills, and softwa
 - Experience developing enterprise applications and financial services solutions.
 - Strong background in API development, database management, and distributed systems.
 
-## 📫 Let's Connect
+
+<h2 align="center">📫 Let's Connect</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nelsonamayag/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://nelson-amaya-portfolio.onrender.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <a href="https://nelson-amaya-portfolio.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
-I'm always open to professional connections, interesting projects, and new opportunities.
+<p align="center">
+  Open to professional connections, interesting projects, and new opportunities.
+</p>
+
