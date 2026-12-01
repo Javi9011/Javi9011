@@ -12,7 +12,7 @@ I enjoy designing scalable systems, solving complex technical problems, and tran
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nelsonamayag/)
 
-📍 **Based in Canada**
+📍 **Based in Canada · Open to backend, full-stack, and cloud opportunities.**
 
 ---
 
