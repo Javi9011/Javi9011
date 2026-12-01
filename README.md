@@ -126,12 +126,18 @@ My professional portfolio showcasing my experience, technical skills, and softwa
 - Strong background in API development, database management, and distributed systems.
 
 
-## 🤝 Let's Connect
+## 📫 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new software engineering opportunities.
+<p align="center">
+  <a href="https://nelson-amaya-portfolio.onrender.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/nelsonamayag/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Javi9011">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-🌐 [Portfolio](https://nelson-amaya-portfolio.onrender.com)
-
-💼 [LinkedIn](https://www.linkedin.com/in/nelsonamayag/)
-
-🐙 [GitHub](https://github.com/Javi9011)
+I'm always open to connecting with software engineers, discussing technology, and exploring new professional opportunities.</p>
